@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+reference_app/node_modules/
+verifier/node_modules/
+
+# Build outputs
+dist/
+reference_app/dist/
+*.tsbuildinfo
+
+# Python virtualenvs & caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs & temporary test artifacts
+*.log
+npm-debug.log*
+verifier/test-results/
+verifier/.tmp/
+
+# Environment secrets
+.env
+.env.*
+
+# Explicitly keep lockfiles and verification screenshot evidence in repo:
+# !reference_app/package-lock.json
+# !verifier/package-lock.json
+# !verifier/verification_screenshots/*.png

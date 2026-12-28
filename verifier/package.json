@@ -1,0 +1,15 @@
+{
+  "name": "molecule-lab-verifier",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Decoupled Playwright WebGL end-to-end verification suite for reference_app",
+  "scripts": {
+    "verify:data": "node verify_data.mjs",
+    "verify:app": "node verify_app.mjs",
+    "verify:all": "node verify_data.mjs && node verify_app.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.49.1"
+  }
+}

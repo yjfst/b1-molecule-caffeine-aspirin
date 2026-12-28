@@ -1,0 +1,151 @@
+{
+  "schemaVersion": "1.0.0",
+  "description": "CPK molecular color palette, covalent/van der Waals radii (Angstrom), IUPAC atomic weights, rendering presets, and dark-studio UI tokens for the Caffeine & Aspirin 3D Comparative Laboratory.",
+  "units": {
+    "length": "Å",
+    "angle": "°",
+    "mass": "g/mol",
+    "surfaceArea": "Å²",
+    "worldScale": "1 scene unit = 1.0 Å"
+  },
+  "elements": {
+    "C": {
+      "symbol": "C",
+      "nameZh": "碳",
+      "nameEn": "Carbon",
+      "atomicNumber": 6,
+      "atomicMass": 12.011,
+      "covalentRadius": 0.76,
+      "vdwRadius": 1.70,
+      "valence": 4,
+      "color": "#5A6577",
+      "classicCpkHex": "#303030",
+      "highlightColor": "#94A3B8",
+      "roughness": 0.34,
+      "metalness": 0.14,
+      "colorNote": "采用中深石墨灰（而非纯黑）以保证在暗色科研画布 #0B1120 中具有清晰的立体轮廓与高光层次"
+    },
+    "H": {
+      "symbol": "H",
+      "nameZh": "氢",
+      "nameEn": "Hydrogen",
+      "atomicNumber": 1,
+      "atomicMass": 1.008,
+      "covalentRadius": 0.31,
+      "vdwRadius": 1.20,
+      "valence": 1,
+      "color": "#F1F5F9",
+      "classicCpkHex": "#FFFFFF",
+      "highlightColor": "#FFFFFF",
+      "roughness": 0.24,
+      "metalness": 0.05,
+      "colorNote": "高亮度实验室柔白，避免纯白过曝丢失球体明暗过渡"
+    },
+    "N": {
+      "symbol": "N",
+      "nameZh": "氮",
+      "nameEn": "Nitrogen",
+      "atomicNumber": 7,
+      "atomicMass": 14.007,
+      "covalentRadius": 0.71,
+      "vdwRadius": 1.55,
+      "valence": 3,
+      "color": "#3B82F6",
+      "classicCpkHex": "#3050F8",
+      "highlightColor": "#60A5FA",
+      "roughness": 0.30,
+      "metalness": 0.10,
+      "colorNote": "经典 CPK 钴蓝色，在暗色背景下具有高可辨识度"
+    },
+    "O": {
+      "symbol": "O",
+      "nameZh": "氧",
+      "nameEn": "Oxygen",
+      "atomicNumber": 8,
+      "atomicMass": 15.999,
+      "covalentRadius": 0.66,
+      "vdwRadius": 1.52,
+      "valence": 2,
+      "color": "#EF4444",
+      "classicCpkHex": "#FF0D0D",
+      "highlightColor": "#F87171",
+      "roughness": 0.28,
+      "metalness": 0.10,
+      "colorNote": "经典 CPK 绯红色，清晰标示羰基、羧基与酯基氧原子"
+    }
+  },
+  "hybridizationInfo": {
+    "sp2": {
+      "label": "sp²",
+      "geometryZh": "平面三角形（理想键角 ~120°）",
+      "geometryEn": "Trigonal Planar (~120°)"
+    },
+    "sp3": {
+      "label": "sp³",
+      "geometryZh": "正四面体（理想键角 ~109.5°）",
+      "geometryEn": "Tetrahedral (~109.5°)"
+    },
+    "1s": {
+      "label": "1s",
+      "geometryZh": "未杂化 1s 轨道（单共价键端基）",
+      "geometryEn": "Un-hybridized 1s terminal orbital"
+    }
+  },
+  "renderModes": {
+    "ball_and_stick": {
+      "id": "ball_and_stick",
+      "nameZh": "球棍模式",
+      "nameEn": "Ball-and-Stick",
+      "radiusBasis": "covalentRadius",
+      "atomRadiusScale": 0.48,
+      "minAtomRadius": 0.21,
+      "singleBondRadius": 0.085,
+      "doubleBondRadius": 0.054,
+      "doubleBondOffset": 0.086,
+      "aromaticInnerRadius": 0.036,
+      "aromaticInnerOffset": 0.135,
+      "aromaticDashCount": 4,
+      "splitColorBonds": true,
+      "showBonds": true
+    },
+    "space_filling": {
+      "id": "space_filling",
+      "nameZh": "空间填充 (CPK)",
+      "nameEn": "Space-Filling (CPK)",
+      "radiusBasis": "vdwRadius",
+      "atomRadiusScale": 1.0,
+      "minAtomRadius": 1.2,
+      "splitColorBonds": false,
+      "showBonds": false
+    },
+    "stick": {
+      "id": "stick",
+      "nameZh": "骨架/棍棒模式",
+      "nameEn": "Stick / Skeletal",
+      "radiusBasis": "fixed",
+      "jointRadius": 0.085,
+      "singleBondRadius": 0.085,
+      "doubleBondRadius": 0.052,
+      "doubleBondOffset": 0.082,
+      "aromaticInnerRadius": 0.034,
+      "aromaticInnerOffset": 0.13,
+      "aromaticDashCount": 4,
+      "splitColorBonds": true,
+      "showBonds": true
+    }
+  },
+  "uiPalette": {
+    "canvasBgCenter": "#13203A",
+    "canvasBgEdge": "#080D1A",
+    "panelBg": "rgba(15, 23, 42, 0.84)",
+    "panelBorder": "rgba(148, 163, 184, 0.20)",
+    "textPrimary": "#F8FAFC",
+    "textSecondary": "#CBD5E1",
+    "textMuted": "#94A3B8",
+    "accentCyan": "#38BDF8",
+    "selectionGlow": "#22D3EE",
+    "measureDistance": "#F59E0B",
+    "measureAngle": "#10B981",
+    "functionalHighlight": "#A855F7"
+  }
+}

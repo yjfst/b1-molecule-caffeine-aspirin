@@ -1,0 +1,457 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#13203A" />
+      <stop offset="100%" stop-color="#070C18" />
+    </radialGradient>
+    <radialGradient id="sphereC" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#94A3B8" />
+      <stop offset="45%" stop-color="#5A6577" />
+      <stop offset="100%" stop-color="#293241" />
+    </radialGradient>
+    <radialGradient id="sphereN" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#93C5FD" />
+      <stop offset="45%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </radialGradient>
+    <radialGradient id="sphereO" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FCA5A5" />
+      <stop offset="45%" stop-color="#EF4444" />
+      <stop offset="100%" stop-color="#991B1B" />
+    </radialGradient>
+    <radialGradient id="sphereH" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </radialGradient>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.30" />
+    </linearGradient>
+    <filter id="glowCyan" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
+      .panel { fill: rgba(12, 19, 34, 0.86); stroke: rgba(148, 163, 184, 0.24); stroke-width: 1; }
+      .subbox { fill: rgba(2, 6, 23, 0.52); stroke: rgba(148, 163, 184, 0.14); stroke-width: 1; }
+      .t-primary { fill: #F8FAFC; }
+      .t-secondary { fill: #CBD5E1; }
+      .t-muted { fill: #94A3B8; }
+      .t-cyan { fill: #38BDF8; }
+      .t-amber { fill: #FBBF24; }
+      .t-emerald { fill: #34D399; }
+      .t-purple { fill: #C084FC; }
+    </style>
+  </defs>
+
+  <!-- Scientific Studio Dark Background -->
+  <rect width="1440" height="900" fill="url(#bgGrad)" />
+
+  <!-- Subtle Reference Grid Inside Clear Center Viewport -->
+  <g stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1">
+    <line x1="310" y1="90" x2="1130" y2="90" />
+    <line x1="310" y1="220" x2="1130" y2="220" />
+    <line x1="310" y1="350" x2="1130" y2="350" />
+    <line x1="310" y1="480" x2="1130" y2="480" />
+    <line x1="310" y1="610" x2="1130" y2="610" />
+    <line x1="310" y1="740" x2="1130" y2="740" />
+    <line x1="440" y1="80" x2="440" y2="800" />
+    <line x1="580" y1="80" x2="580" y2="800" />
+    <line x1="720" y1="80" x2="720" y2="800" />
+    <line x1="860" y1="80" x2="860" y2="800" />
+    <line x1="1000" y1="80" x2="1000" y2="800" />
+  </g>
+
+  <!-- Clear Center Viewport Safe-Zone Guide -->
+  <rect x="302" y="76" width="836" height="740" rx="14" fill="none" stroke="#38BDF8" stroke-opacity="0.16" stroke-dasharray="6 6" />
+  <text x="720" y="98" text-anchor="middle" class="mono t-muted" font-size="11">UNOBSTRUCTED 3D WEBGL VIEWPORT · SAME WORLD SCALE (1 SCENE UNIT = 1.0 Å)</text>
+
+  <!-- ==================== TOP BAR ==================== -->
+  <g transform="translate(12, 10)">
+    <rect width="1416" height="52" rx="12" class="panel" />
+    <!-- Brand -->
+    <rect x="12" y="10" width="32" height="32" rx="8" fill="url(#brandGrad)" stroke="#38BDF8" stroke-opacity="0.45" />
+    <circle cx="28" cy="26" r="3" fill="#38BDF8" />
+    <ellipse cx="28" cy="26" rx="10" ry="4" fill="none" stroke="#38BDF8" stroke-width="1.3" transform="rotate(30 28 26)" />
+    <ellipse cx="28" cy="26" rx="10" ry="4" fill="none" stroke="#38BDF8" stroke-width="1.3" transform="rotate(-30 28 26)" />
+    <text x="54" y="24" class="sans t-primary" font-size="14" font-weight="700">3D 分子结构对比实验室</text>
+    <text x="54" y="39" class="mono t-muted" font-size="10.5">Caffeine &amp; Aspirin · WebGL PBR Reference Spec</text>
+
+    <!-- View Switcher -->
+    <rect x="470" y="9" width="376" height="34" rx="9" fill="rgba(2,6,23,0.65)" stroke="rgba(148,163,184,0.2)" />
+    <text x="530" y="30" text-anchor="middle" class="sans t-secondary" font-size="12" font-weight="600">咖啡因 C₈H₁₀N₄O₂</text>
+    <text x="652" y="30" text-anchor="middle" class="sans t-secondary" font-size="12" font-weight="600">阿司匹林 C₉H₈O₄</text>
+    <rect x="716" y="12" width="126" height="28" rx="7" fill="rgba(56,189,248,0.22)" stroke="rgba(56,189,248,0.6)" />
+    <text x="779" y="30" text-anchor="middle" class="sans t-cyan" font-size="12" font-weight="700">双分子对比</text>
+
+    <!-- Render Mode Switcher & PNG Export -->
+    <rect x="960" y="9" width="318" height="34" rx="9" fill="rgba(2,6,23,0.65)" stroke="rgba(148,163,184,0.2)" />
+    <rect x="964" y="12" width="88" height="28" rx="7" fill="rgba(56,189,248,0.22)" stroke="rgba(56,189,248,0.6)" />
+    <text x="1008" y="30" text-anchor="middle" class="sans t-cyan" font-size="11.5" font-weight="700">球棍模式</text>
+    <text x="1116" y="30" text-anchor="middle" class="sans t-secondary" font-size="11.5">空间填充 CPK</text>
+    <text x="1226" y="30" text-anchor="middle" class="sans t-secondary" font-size="11.5">骨架模式</text>
+
+    <rect x="1290" y="10" width="112" height="32" rx="8" fill="rgba(14,165,233,0.24)" stroke="rgba(56,189,248,0.55)" />
+    <text x="1346" y="30" text-anchor="middle" class="sans t-primary" font-size="12" font-weight="600">导出 PNG</text>
+  </g>
+
+  <!-- ==================== LEFT PANEL ==================== -->
+  <g transform="translate(12, 74)">
+    <!-- Comparison Table Card -->
+    <rect width="274" height="332" rx="12" class="panel" />
+    <text x="14" y="26" class="sans t-primary" font-size="13.5" font-weight="700">双分子理化参数对比</text>
+    <rect x="174" y="12" width="86" height="20" rx="10" fill="rgba(56,189,248,0.16)" stroke="rgba(56,189,248,0.45)" />
+    <text x="217" y="26" text-anchor="middle" class="mono t-cyan" font-size="10">同比例 1:1 Å</text>
+
+    <g transform="translate(14, 48)" font-size="11">
+      <text x="0" y="12" class="sans t-muted">参数指标</text>
+      <text x="165" y="12" text-anchor="end" class="sans t-cyan">咖啡因</text>
+      <text x="244" y="12" text-anchor="end" class="sans t-purple">阿司匹林</text>
+      <line x1="0" y1="20" x2="246" y2="20" stroke="rgba(148,163,184,0.22)" />
+
+      <text x="0" y="42" class="sans t-secondary">分子式</text>
+      <text x="165" y="42" text-anchor="end" class="mono t-primary">C₈H₁₀N₄O₂</text>
+      <text x="244" y="42" text-anchor="end" class="mono t-primary">C₉H₈O₄</text>
+
+      <text x="0" y="70" class="sans t-secondary">分子量 (g/mol)</text>
+      <text x="165" y="70" text-anchor="end" class="mono t-primary">194.19</text>
+      <text x="244" y="70" text-anchor="end" class="mono t-primary">180.16</text>
+
+      <text x="0" y="98" class="sans t-secondary">原子 / 重原子</text>
+      <text x="165" y="98" text-anchor="end" class="mono t-primary">24 / 14</text>
+      <text x="244" y="98" text-anchor="end" class="mono t-primary">21 / 13</text>
+
+      <text x="0" y="126" class="sans t-secondary">共价键 / 环数</text>
+      <text x="165" y="126" text-anchor="end" class="mono t-primary">25 / 2</text>
+      <text x="244" y="126" text-anchor="end" class="mono t-primary">21 / 1</text>
+
+      <text x="0" y="154" class="sans t-secondary">氢键供体 HBD</text>
+      <text x="165" y="154" text-anchor="end" class="mono t-primary">0</text>
+      <text x="244" y="154" text-anchor="end" class="mono t-primary">1</text>
+
+      <text x="0" y="182" class="sans t-secondary">氢键受体 HBA</text>
+      <text x="165" y="182" text-anchor="end" class="mono t-primary">3 (6)</text>
+      <text x="244" y="182" text-anchor="end" class="mono t-primary">3 (4)</text>
+
+      <text x="0" y="210" class="sans t-secondary">极性面积 TPSA</text>
+      <text x="165" y="210" text-anchor="end" class="mono t-primary">61.82 Å²</text>
+      <text x="244" y="210" text-anchor="end" class="mono t-primary">63.60 Å²</text>
+
+      <text x="0" y="238" class="sans t-secondary">旋键 / LogP</text>
+      <text x="165" y="238" text-anchor="end" class="mono t-primary">0 / -1.03</text>
+      <text x="244" y="238" text-anchor="end" class="mono t-primary">2 / 1.31</text>
+
+      <text x="0" y="268" class="sans t-muted" font-size="10">口径：RDKit Ertl TPSA；括号为 Lipinski N+O</text>
+    </g>
+
+    <!-- Functional Group Card -->
+    <g transform="translate(0, 344)">
+      <rect width="274" height="174" rx="12" class="panel" />
+      <text x="14" y="24" class="sans t-primary" font-size="13" font-weight="700">官能团高亮联动</text>
+      <g transform="translate(14, 38)">
+        <rect width="122" height="28" rx="8" fill="rgba(168,85,247,0.22)" stroke="#C084FC" />
+        <circle cx="12" cy="14" r="4" fill="#38BDF8" />
+        <text x="22" y="18" class="sans t-primary" font-size="11">嘌呤双环母核</text>
+
+        <rect x="128" width="118" height="28" rx="8" class="subbox" />
+        <circle cx="140" cy="14" r="4" fill="#F87171" />
+        <text x="150" y="18" class="sans t-secondary" font-size="11">双羰基 (C=O)</text>
+
+        <rect y="36" width="118" height="28" rx="8" class="subbox" />
+        <circle cx="12" cy="50" r="4" fill="#A78BFA" />
+        <text x="22" y="54" class="sans t-secondary" font-size="11">三甲基 (-CH₃)</text>
+
+        <rect x="124" y="36" width="122" height="28" rx="8" class="subbox" />
+        <circle cx="136" cy="50" r="4" fill="#38BDF8" />
+        <text x="146" y="54" class="sans t-secondary" font-size="11">苯环芳香母核</text>
+
+        <rect y="72" width="112" height="28" rx="8" class="subbox" />
+        <circle cx="12" cy="86" r="4" fill="#F87171" />
+        <text x="22" y="90" class="sans t-secondary" font-size="11">羧基 (-COOH)</text>
+
+        <rect x="118" y="72" width="128" height="28" rx="8" class="subbox" />
+        <circle cx="130" cy="86" r="4" fill="#A78BFA" />
+        <text x="140" y="90" class="sans t-secondary" font-size="11">乙酰氧基 (-OAc)</text>
+      </g>
+    </g>
+
+    <!-- CPK Legend Card -->
+    <g transform="translate(0, 530)">
+      <rect width="274" height="148" rx="12" class="panel" />
+      <text x="14" y="24" class="sans t-primary" font-size="13" font-weight="700">CPK 元素图例</text>
+      <text x="260" y="24" text-anchor="end" class="sans t-muted" font-size="10">共价 / 范德华 (Å)</text>
+
+      <g transform="translate(14, 38)">
+        <rect width="120" height="44" rx="8" class="subbox" />
+        <circle cx="20" cy="22" r="9" fill="url(#sphereC)" />
+        <text x="36" y="19" class="sans t-primary" font-size="11.5" font-weight="700">C 碳</text>
+        <text x="36" y="34" class="mono t-muted" font-size="10">0.76 / 1.70 Å</text>
+
+        <rect x="126" width="120" height="44" rx="8" class="subbox" />
+        <circle cx="146" cy="22" r="9" fill="url(#sphereH)" />
+        <text x="162" y="19" class="sans t-primary" font-size="11.5" font-weight="700">H 氢</text>
+        <text x="162" y="34" class="mono t-muted" font-size="10">0.31 / 1.20 Å</text>
+
+        <rect y="52" width="120" height="44" rx="8" class="subbox" />
+        <circle cx="20" cy="74" r="9" fill="url(#sphereN)" />
+        <text x="36" y="71" class="sans t-primary" font-size="11.5" font-weight="700">N 氮</text>
+        <text x="36" y="86" class="mono t-muted" font-size="10">0.71 / 1.55 Å</text>
+
+        <rect x="126" y="52" width="120" height="44" rx="8" class="subbox" />
+        <circle cx="146" cy="74" r="9" fill="url(#sphereO)" />
+        <text x="162" y="71" class="sans t-primary" font-size="11.5" font-weight="700">O 氧</text>
+        <text x="162" y="86" class="mono t-muted" font-size="10">0.66 / 1.52 Å</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== CENTER 3D MOLECULE ILLUSTRATION ==================== -->
+  <!-- Left Molecule: Caffeine Schematic (Purine 6+5 + In-Plane Double Bonds + Distance Measure) -->
+  <g transform="translate(515, 430)">
+    <!-- 6-membered pyrimidinedione + 5-membered imidazole fused bonds -->
+    <g stroke-linecap="round">
+      <!-- Split-color ring bonds -->
+      <line x1="-88" y1="-40" x2="-34" y2="-70" stroke="#3B82F6" stroke-width="6" />
+      <line x1="-34" y1="-70" x2="22" y2="-38" stroke="#5A6577" stroke-width="6" />
+      <line x1="-88" y1="-40" x2="-88" y2="26" stroke="#5A6577" stroke-width="6" />
+      <line x1="-88" y1="26" x2="-34" y2="58" stroke="#3B82F6" stroke-width="6" />
+      <line x1="-34" y1="58" x2="22" y2="26" stroke="#5A6577" stroke-width="6" />
+      <line x1="22" y1="-38" x2="22" y2="26" stroke="#5A6577" stroke-width="6" />
+      <!-- Imidazole 5-ring -->
+      <line x1="22" y1="-38" x2="80" y2="-56" stroke="#3B82F6" stroke-width="6" />
+      <line x1="80" y1="-56" x2="112" y2="-6" stroke="#5A6577" stroke-width="6" />
+      <line x1="112" y1="-6" x2="80" y2="44" stroke="#3B82F6" stroke-width="6" />
+      <line x1="80" y1="44" x2="22" y2="26" stroke="#5A6577" stroke-width="6" />
+      <!-- Inward aromatic dashed resonance inside 5-ring -->
+      <polygon points="34,-28 74,-42 98,-6 74,30 34,16" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-dasharray="7 5" />
+
+      <!-- IN-PLANE PARALLEL DOUBLE BONDS for C2=O1 and C6=O2 -->
+      <!-- C6=O2 (top-left) -->
+      <line x1="-39" y1="-70" x2="-39" y2="-130" stroke="#EF4444" stroke-width="4" />
+      <line x1="-29" y1="-70" x2="-29" y2="-130" stroke="#EF4444" stroke-width="4" />
+      <!-- C2=O1 (bottom-left) -->
+      <line x1="-91" y1="21" x2="-142" y2="50" stroke="#EF4444" stroke-width="4" />
+      <line x1="-85" y1="31" x2="-136" y2="60" stroke="#EF4444" stroke-width="4" />
+
+      <!-- N-Methyl sticks -->
+      <line x1="-88" y1="-40" x2="-142" y2="-70" stroke="#5A6577" stroke-width="5" />
+      <line x1="-34" y1="58" x2="-34" y2="118" stroke="#5A6577" stroke-width="5" />
+      <line x1="80" y1="-56" x2="106" y2="-112" stroke="#5A6577" stroke-width="5" />
+    </g>
+
+    <!-- Atoms -->
+    <circle cx="-88" cy="-40" r="16" fill="url(#sphereN)" />
+    <circle cx="-34" cy="-70" r="17" fill="url(#sphereC)" />
+    <circle cx="-88" cy="26" r="17" fill="url(#sphereC)" />
+    <circle cx="-34" cy="58" r="16" fill="url(#sphereN)" />
+    <circle cx="22" cy="-38" r="17" fill="url(#sphereC)" />
+    <circle cx="22" cy="26" r="17" fill="url(#sphereC)" />
+    <circle cx="80" cy="-56" r="16" fill="url(#sphereN)" />
+    <circle cx="112" cy="-6" r="17" fill="url(#sphereC)" />
+    <circle cx="80" cy="44" r="16" fill="url(#sphereN)" />
+    <!-- Oxygens -->
+    <circle cx="-34" cy="-130" r="16" fill="url(#sphereO)" />
+    <circle cx="-139" cy="55" r="16" fill="url(#sphereO)" />
+    <!-- Methyl C + H -->
+    <circle cx="-142" cy="-70" r="15" fill="url(#sphereC)" />
+    <circle cx="-164" cy="-56" r="9" fill="url(#sphereH)" />
+    <circle cx="-154" cy="-94" r="9" fill="url(#sphereH)" />
+    <circle cx="-34" cy="118" r="15" fill="url(#sphereC)" />
+    <circle cx="-54" cy="134" r="9" fill="url(#sphereH)" />
+    <circle cx="-14" cy="134" r="9" fill="url(#sphereH)" />
+    <circle cx="106" cy="-112" r="15" fill="url(#sphereC)" />
+    <circle cx="130" cy="-116" r="9" fill="url(#sphereH)" />
+    <circle cx="144" cy="-6" r="9" fill="url(#sphereH)" />
+
+    <!-- Selected Atom Cyan Halo on C2 -->
+    <circle cx="-88" cy="26" r="24" fill="none" stroke="#22D3EE" stroke-width="2.2" filter="url(#glowCyan)" />
+
+    <!-- 3D Distance Measurement Overlay (Amber Dashed Line + 1.23 Å Pill) -->
+    <line x1="-88" y1="26" x2="-139" y2="55" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="6 4" />
+    <rect x="-176" y="72" width="76" height="24" rx="12" fill="rgba(120,53,15,0.92)" stroke="#FBBF24" stroke-width="1.5" />
+    <text x="-138" y="88" text-anchor="middle" class="mono" fill="#FEF3C7" font-size="11.5" font-weight="700">1.23 Å</text>
+
+    <!-- Floating Molecule Title Pill -->
+    <rect x="-78" y="168" width="156" height="28" rx="14" fill="rgba(15,23,42,0.88)" stroke="rgba(56,189,248,0.72)" />
+    <text x="0" y="186" text-anchor="middle" class="sans t-primary" font-size="12" font-weight="700">咖啡因 · C₈H₁₀N₄O₂</text>
+  </g>
+
+  <!-- Right Molecule: Aspirin Schematic (Benzene Aromatic + Twisted Ortho Substituents + Angle Arc) -->
+  <g transform="translate(925, 430)">
+    <!-- Benzene Ring Bonds -->
+    <g stroke-linecap="round">
+      <polygon points="-96,-34 -42,-66 12,-34 12,30 -42,62 -96,30" fill="none" stroke="#5A6577" stroke-width="6" />
+      <!-- Inward aromatic resonance dashed ring -->
+      <polygon points="-84,-26 -42,-51 0,-26 0,22 -42,47 -84,22" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-dasharray="7 5" />
+
+      <!-- Carboxyl -COOH (top-right) -->
+      <line x1="12" y1="-34" x2="72" y2="-66" stroke="#5A6577" stroke-width="6" />
+      <!-- In-plane C=O double bond -->
+      <line x1="68" y1="-68" x2="88" y2="-122" stroke="#EF4444" stroke-width="4" />
+      <line x1="77" y1="-64" x2="97" y2="-118" stroke="#EF4444" stroke-width="4" />
+      <!-- C-OH -->
+      <line x1="72" y1="-66" x2="128" y2="-38" stroke="#EF4444" stroke-width="5.5" />
+      <line x1="128" y1="-38" x2="154" y2="-64" stroke="#E2E8F0" stroke-width="4" />
+
+      <!-- Acetoxy -OCOCH3 (bottom-right, twisted 3D) -->
+      <line x1="12" y1="30" x2="66" y2="58" stroke="#EF4444" stroke-width="5.5" />
+      <line x1="66" y1="58" x2="114" y2="34" stroke="#5A6577" stroke-width="5.5" />
+      <line x1="110" y1="32" x2="124" y2="-18" stroke="#EF4444" stroke-width="3.8" />
+      <line x1="119" y1="35" x2="133" y2="-15" stroke="#EF4444" stroke-width="3.8" />
+      <line x1="114" y1="34" x2="152" y2="78" stroke="#5A6577" stroke-width="5" />
+    </g>
+
+    <!-- 3D Angle Measurement Sector (Emerald 120.0° on Benzene Ring C4-C5-C6) -->
+    <path d="M -96,30 L -60,51 A 42,42 0 0 0 -96,-12 Z" fill="rgba(16,185,129,0.28)" stroke="#34D399" stroke-width="2" />
+    <line x1="-96" y1="30" x2="-96" y2="-34" stroke="#10B981" stroke-width="2.2" stroke-dasharray="5 4" />
+    <line x1="-96" y1="30" x2="-42" y2="62" stroke="#10B981" stroke-width="2.2" stroke-dasharray="5 4" />
+    <rect x="-152" y="72" width="76" height="24" rx="12" fill="rgba(6,78,59,0.92)" stroke="#34D399" stroke-width="1.5" />
+    <text x="-114" y="88" text-anchor="middle" class="mono" fill="#D1FAE5" font-size="11.5" font-weight="700">120.0°</text>
+
+    <!-- Atoms -->
+    <circle cx="-96" cy="-34" r="16" fill="url(#sphereC)" />
+    <circle cx="-42" cy="-66" r="16" fill="url(#sphereC)" />
+    <circle cx="12" cy="-34" r="16" fill="url(#sphereC)" />
+    <circle cx="12" cy="30" r="16" fill="url(#sphereC)" />
+    <circle cx="-42" cy="62" r="16" fill="url(#sphereC)" />
+    <circle cx="-96" cy="30" r="16" fill="url(#sphereC)" />
+    <circle cx="72" cy="-66" r="16" fill="url(#sphereC)" />
+    <circle cx="92" cy="-120" r="15" fill="url(#sphereO)" />
+    <circle cx="128" cy="-38" r="15" fill="url(#sphereO)" />
+    <circle cx="154" cy="-64" r="9" fill="url(#sphereH)" />
+    <circle cx="66" cy="58" r="15" fill="url(#sphereO)" />
+    <circle cx="114" cy="34" r="16" fill="url(#sphereC)" />
+    <circle cx="128" cy="-16" r="14" fill="url(#sphereO)" />
+    <circle cx="152" cy="78" r="15" fill="url(#sphereC)" />
+    <circle cx="-128" cy="-52" r="9" fill="url(#sphereH)" />
+    <circle cx="-42" cy="-102" r="9" fill="url(#sphereH)" />
+    <circle cx="-128" cy="48" r="9" fill="url(#sphereH)" />
+    <circle cx="-42" cy="98" r="9" fill="url(#sphereH)" />
+
+    <!-- Floating Molecule Title Pill -->
+    <rect x="-78" y="168" width="156" height="28" rx="14" fill="rgba(15,23,42,0.88)" stroke="rgba(167,139,250,0.72)" />
+    <text x="0" y="186" text-anchor="middle" class="sans t-primary" font-size="12" font-weight="700">阿司匹林 · C₉H₈O₄</text>
+  </g>
+
+  <!-- Callout Annotations for Expert Visual Requirements -->
+  <g font-size="10.5" class="sans">
+    <line x1="480" y1="296" x2="545" y2="230" stroke="#F87171" stroke-dasharray="3 3" />
+    <rect x="545" y="210" width="218" height="24" rx="6" fill="rgba(15,23,42,0.9)" stroke="#F87171" stroke-opacity="0.6" />
+    <text x="654" y="226" text-anchor="middle" fill="#FECACA">平面内偏移平行双键 (n_local × b)</text>
+
+    <line x1="882" y1="406" x2="778" y2="310" stroke="#38BDF8" stroke-dasharray="3 3" />
+    <rect x="658" y="286" width="194" height="24" rx="6" fill="rgba(15,23,42,0.9)" stroke="#38BDF8" stroke-opacity="0.6" />
+    <text x="755" y="302" text-anchor="middle" fill="#BAE6FD">芳香环内侧虚线共轭键</text>
+  </g>
+
+  <!-- ==================== RIGHT PANEL ==================== -->
+  <g transform="translate(1150, 74)">
+    <!-- Atom Inspector Card -->
+    <rect width="278" height="332" rx="12" class="panel" />
+    <text x="14" y="26" class="sans t-primary" font-size="13.5" font-weight="700">原子属性检视</text>
+    <rect x="206" y="12" width="58" height="20" rx="10" fill="rgba(56,189,248,0.16)" stroke="rgba(56,189,248,0.45)" />
+    <text x="235" y="26" text-anchor="middle" class="sans t-cyan" font-size="10.5">咖啡因</text>
+
+    <circle cx="34" cy="64" r="19" fill="url(#sphereC)" />
+    <text x="34" y="69" text-anchor="middle" class="sans" fill="#0F172A" font-size="14" font-weight="800">C</text>
+    <text x="64" y="60" class="mono t-cyan" font-size="15" font-weight="700">C2</text>
+    <text x="92" y="60" class="sans t-primary" font-size="12.5">碳 · Carbon</text>
+    <text x="64" y="77" class="sans t-muted" font-size="10.5">原子序数 #6 · 12.011 g/mol</text>
+
+    <g transform="translate(14, 96)">
+      <rect width="250" height="42" rx="7" class="subbox" />
+      <text x="8" y="16" class="sans t-muted" font-size="10">杂化轨道</text>
+      <text x="8" y="33" class="mono t-primary" font-size="11.5">sp² · 平面三角形 (~120°)</text>
+
+      <rect y="48" width="250" height="42" rx="7" class="subbox" />
+      <text x="8" y="64" class="sans t-muted" font-size="10">所属官能团</text>
+      <text x="8" y="81" class="sans t-primary" font-size="11.5">羰基 (C=O)</text>
+
+      <rect y="96" width="250" height="42" rx="7" class="subbox" />
+      <text x="8" y="112" class="sans t-muted" font-size="10">3D 坐标 (Å)</text>
+      <text x="8" y="129" class="mono t-cyan" font-size="10.5">(-1.5400, -0.8200, +0.0000)</text>
+
+      <text x="2" y="158" class="sans t-muted" font-size="10.5">相连化学键 (3)</text>
+      <rect y="166" width="250" height="24" rx="6" class="subbox" />
+      <text x="8" y="182" class="mono t-primary" font-size="11">C2 = O1</text>
+      <text x="148" y="182" class="sans t-muted" font-size="10">双键</text>
+      <text x="242" y="182" text-anchor="end" class="mono t-amber" font-size="11">1.23 Å</text>
+
+      <rect y="194" width="250" height="24" rx="6" class="subbox" />
+      <text x="8" y="210" class="mono t-primary" font-size="11">C2 — N1</text>
+      <text x="148" y="210" class="sans t-muted" font-size="10">单键</text>
+      <text x="242" y="210" text-anchor="end" class="mono t-amber" font-size="11">1.39 Å</text>
+    </g>
+
+    <!-- Measurement Panel Card -->
+    <g transform="translate(0, 344)">
+      <rect width="278" height="202" rx="12" class="panel" />
+      <text x="14" y="24" class="sans t-primary" font-size="13" font-weight="700">实时几何测量</text>
+      <text x="262" y="24" text-anchor="end" class="sans" fill="#FCA5A5" font-size="11">清空</text>
+
+      <rect x="14" y="38" width="250" height="36" rx="8" fill="rgba(120,53,15,0.25)" stroke="rgba(245,158,11,0.5)" />
+      <text x="24" y="60" class="sans" fill="#FDE68A" font-size="11">两点测距 (0.01 Å) · 三点测角 (0.1°)</text>
+
+      <rect x="14" y="84" width="250" height="44" rx="8" class="subbox" />
+      <rect x="14" y="84" width="3" height="44" fill="#F59E0B" />
+      <text x="26" y="102" class="mono t-primary" font-size="11.5">C2 – O1</text>
+      <text x="26" y="118" class="sans t-muted" font-size="10">咖啡因 · 共价键</text>
+      <text x="252" y="110" text-anchor="end" class="mono t-amber" font-size="13" font-weight="700">1.23 Å</text>
+
+      <rect x="14" y="136" width="250" height="44" rx="8" class="subbox" />
+      <rect x="14" y="136" width="3" height="44" fill="#10B981" />
+      <text x="26" y="154" class="mono t-primary" font-size="11.5">C4 – C5 – C6</text>
+      <text x="26" y="170" class="sans t-muted" font-size="10">阿司匹林 · 三点夹角</text>
+      <text x="252" y="162" text-anchor="end" class="mono t-emerald" font-size="13" font-weight="700">120.0°</text>
+    </g>
+
+    <!-- Collapsible Atom Picker -->
+    <g transform="translate(0, 558)">
+      <rect width="278" height="44" rx="12" class="panel" />
+      <text x="14" y="27" class="sans t-primary" font-size="12.5" font-weight="700">原子索引快速点选</text>
+      <text x="262" y="27" text-anchor="end" class="sans t-muted" font-size="11">展开 ▼</text>
+    </g>
+  </g>
+
+  <!-- ==================== SCALE BAR HUD ==================== -->
+  <g transform="translate(302, 796)">
+    <rect width="268" height="28" rx="8" fill="rgba(8,13,26,0.72)" stroke="rgba(148,163,184,0.2)" />
+    <path d="M 14 10 L 14 18 L 78 18 L 78 10" fill="none" stroke="#38BDF8" stroke-width="2" />
+    <text x="88" y="18" class="mono t-secondary" font-size="11">1 Å</text>
+    <text x="122" y="18" class="sans t-muted" font-size="10.5">左键旋转 · 右键平移 · 滚轮缩放</text>
+  </g>
+
+  <!-- ==================== BOTTOM DOCK ==================== -->
+  <g transform="translate(358, 840)">
+    <rect width="724" height="46" rx="12" class="panel" />
+    <text x="20" y="27" class="sans t-muted" font-size="10.5">工具</text>
+    <rect x="48" y="9" width="54" height="28" rx="7" fill="rgba(56,189,248,0.22)" stroke="rgba(56,189,248,0.55)" />
+    <text x="75" y="27" text-anchor="middle" class="sans t-cyan" font-size="11.5" font-weight="600">检视</text>
+    <rect x="108" y="9" width="54" height="28" rx="7" class="subbox" />
+    <text x="135" y="27" text-anchor="middle" class="sans t-amber" font-size="11.5">测距</text>
+    <rect x="168" y="9" width="54" height="28" rx="7" class="subbox" />
+    <text x="195" y="27" text-anchor="middle" class="sans t-emerald" font-size="11.5">测角</text>
+
+    <line x1="236" y1="12" x2="236" y2="34" stroke="rgba(148,163,184,0.25)" />
+    <text x="252" y="27" class="sans t-muted" font-size="10.5">视角</text>
+    <text x="296" y="27" text-anchor="middle" class="sans t-secondary" font-size="11.5">默认</text>
+    <text x="342" y="27" text-anchor="middle" class="sans t-secondary" font-size="11.5">正视</text>
+    <text x="388" y="27" text-anchor="middle" class="sans t-secondary" font-size="11.5">俯视</text>
+    <text x="434" y="27" text-anchor="middle" class="sans t-secondary" font-size="11.5">侧视</text>
+    <text x="476" y="27" text-anchor="middle" class="sans t-secondary" font-size="11.5">重置</text>
+
+    <line x1="502" y1="12" x2="502" y2="34" stroke="rgba(148,163,184,0.25)" />
+    <rect x="516" y="9" width="66" height="28" rx="7" fill="rgba(56,189,248,0.2)" stroke="rgba(56,189,248,0.5)" />
+    <text x="549" y="27" text-anchor="middle" class="sans t-cyan" font-size="11.5">H 氢原子</text>
+    <rect x="588" y="9" width="56" height="28" rx="7" class="subbox" />
+    <text x="616" y="27" text-anchor="middle" class="sans t-secondary" font-size="11.5">编号</text>
+    <rect x="650" y="9" width="58" height="28" rx="7" class="subbox" />
+    <text x="679" y="27" text-anchor="middle" class="sans t-secondary" font-size="11.5">自转</text>
+  </g>
+</svg>
